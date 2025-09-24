@@ -16,6 +16,12 @@
     <link rel="stylesheet" href="css/contact.css">
     <!-- Custom JS -->
     <script src="js/contact.js"></script>
+{% extends 'blog/base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/men.css' %}">
+{% endblock %}
 </head>
 <body>
     <div class="contact-page">

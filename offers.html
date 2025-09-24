@@ -15,6 +15,12 @@
     <link rel="stylesheet" href="css/custom.css">
     <!-- Custom JS -->
     <script src="js/offers.js" defer></script>
+{% extends 'blog/base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/men.css' %}">
+{% endblock %}
 </head>
 <body>
     <!-- Navbar -->
